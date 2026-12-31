@@ -100,3 +100,6 @@ InitTestScene*.unity*
 
 # vscode
 .vscode
+
+# Unity editor upgrade reports
+/UpgradeLog*.htm
